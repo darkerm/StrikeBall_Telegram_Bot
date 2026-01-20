@@ -1,0 +1,8 @@
+aiogram
+aiofiles
+certifi
+magic-filter
+pydantic
+python-dotenv
+typing_extensions
+apscheduler
